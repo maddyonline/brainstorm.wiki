@@ -2,7 +2,7 @@
 
 ## Initial MVP
 
-Follow the plan described in [how to create marketplace](https://github.com/maddyonline/brainstorm/wiki/How-to-build-an-online-marketplace) and create a basic MVP which has the following features. See also https://github.com/maddyonline/brainstorm/wiki/How-to-build-an-online-marketplace.
+Follow the plan described in [how to create marketplace](https://github.com/maddyonline/brainstorm/wiki/How-to-build-an-online-marketplace) and create a basic MVP which has the following features.
 
 1. Users can signup
 2. User can buy points
