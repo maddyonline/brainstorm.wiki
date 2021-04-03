@@ -1,3 +1,5 @@
+Expanding on topics discussed here: [sponsored sprints](https://github.com/maddyonline/brainstorm/discussions/4)
+
 # Entities
 
 * Requestor - requests tasks and pays money
